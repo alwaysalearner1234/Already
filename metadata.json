@@ -1,0 +1,6 @@
+{
+  "name": "Already",
+  "description": "Your next change, ready before you ask. Speculative AI coding studio powered by Fireworks Nexus Auto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
